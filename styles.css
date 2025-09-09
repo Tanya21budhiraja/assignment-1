@@ -1,0 +1,483 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    height: 100vh;
+}
+
+.sidebar {
+    margin-top: 11px;
+    background: linear-gradient(180deg, #f6d8dd 0%, #bfd8e1 100%);
+    color: black;
+    padding: 20px 0;
+    overflow-y: auto;
+    height: 97%;
+    border-radius: 20px;
+}
+
+.logo-section {
+    padding: 0 20px 30px 20px;
+    margin-bottom: 0px;
+}
+
+.logo {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+}
+
+.nav-item i {
+    width: 20px;
+    margin-right: 15px;
+    font-size: 16px;
+}
+
+.nav-text {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    margin-top: auto;
+    border-radius: 8px;
+    margin: 20px 10px 20px 10px;
+}
+
+.user-avatar {
+    margin-right: 12px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-info {
+    flex: 1;
+}
+
+.user-name {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.user-role {
+    font-size: 12px;
+    color: #bdc3c7;
+}
+
+.dropdown-arrow {
+    font-size: 12px;
+    color: #bdc3c7;
+}
+
+.avatar{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fafafa;
+    background-color: yellow;
+}
+
+.date-section {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    margin: 0 15px 100px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.date-text {
+    flex: 1;
+    margin: 0 10px;
+}
+
+.nav-menu {
+    padding: 0 px;
+    margin-bottom: 100px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.nav-item:hover {
+    background-color: #34495e;
+}
+
+.nav-item.active {
+    background-color: #ffffff;
+    width: 140%;
+}
+
+.main-content {
+    background-color: #f8f9fa;
+    padding: 30px;
+    overflow-y: auto;
+    position: relative;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.header-right {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0;
+}
+
+.greeting {
+    color: #8e8e8e;
+    font-size: 16px;
+    margin-bottom: 5px;
+    margin: 0;
+}
+
+.page-title {
+    color: #6c757d;
+    font-size: 32px;
+    margin: 0;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 10px 15px;
+    min-width: 300px;
+}
+
+.search-container i {
+    color: #6c757d;
+    margin-right: 10px;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+    text-align: center;
+}
+
+.search-input::placeholder {
+    color: #afb2b5;
+}
+
+.credit-balance-wrapper {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    background: linear-gradient(180deg, #00ff88, #1e7d72);
+    padding: 6px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    z-index: 10;
+}
+
+.credit-balance-card {
+    background-color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 20px;
+    min-width: 200px;
+    position: relative;
+    top: auto;
+    right: auto;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.card-header h3 {
+    font-size: 16px;
+    color: #333;
+    margin: 0;
+}
+
+.balance-amount {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.available-text {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    z-index: 2;
+    background-color: transparent;
+    padding: 0;
+}
+
+.progress-bar {
+    display: flex;
+    width: 100%;
+    height: 25px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    margin-top: 8px;
+}
+
+.progress-fill {
+    width: 76%;
+    height: 100%;
+    background-color: #28a745;
+    border-radius: 15px 0 0 15px;
+}
+
+.progress-remaining {
+    width: 24%;
+    height: 100%;
+    background-color: #044a95;
+    border-radius: 0 15px 15px 0;
+}
+
+.search-container {
+    min-width: 300px;
+    width: 500px;
+    max-width: 1000px; 
+    border-radius: 15px;
+}
+
+.stats-section {
+    display: flex;
+    gap: 100px;
+    margin: 40px 0 30px 0;
+    margin-right: 280px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    position: relative;
+    height: 100px; 
+    width: 250px;
+    gap: 80px;
+}
+
+.stat-number {
+    font-size: 45px;
+    font-weight: bold; 
+    margin-top: 3px;
+    margin-bottom: 8px;
+    line-height: 1;
+}
+
+.stat-card:nth-child(1) .stat-number {
+    color: #28a745;
+}
+
+.stat-card:nth-child(2) .stat-number {
+    color: #fd7e14;
+}
+
+.stat-card:nth-child(3) .stat-number {
+    color: #28a745;
+}
+
+.stat-info {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    color: #6c757d;
+    font-size: 16px;
+    z-index: 2;
+} 
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.data-table thead {
+    background: linear-gradient(135deg, #007bff 0%, #b3000f 100%);
+    color: white;
+    margin-bottom: 90px;
+}
+
+.data-table th {
+    padding: 15px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+}
+
+.data-table th,
+.data-table td {
+    width: 20%;
+    padding: 5px 10px;
+}
+
+.credit-less{
+    color: rgb(194, 41, 41)
+}
+
+.table-body{
+    color: rgb(79, 76, 76);
+}
+
+.one{
+    color: rgb(0, 0, 0);
+}
+
+.table-header {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 20px;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.sort-dropdown {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #6c757d;
+    cursor: pointer;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    position: relative;
+    margin: 10% auto;
+    width: 300px;
+    animation: fadeIn 0.3s;
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    z-index: 1001;
+}
+
+.close-button:hover {
+    color: #000;
+}
+
+.credit-used-card {
+    background: linear-gradient(180deg, #ffd700, #1e7d72);
+    padding: 6px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.credit-used-card .card-header,
+.credit-used-card .balance-amount,
+.credit-used-card .balance-status {
+    background-color: white;
+    margin: 0;
+    padding: 20px;
+    border: none;
+}
+
+.credit-used-card .card-header {
+    border-radius: 12px 12px 0 0;
+    padding-bottom: 10px;
+}
+
+.credit-used-card .balance-amount {
+    padding: 0 20px;
+    border-bottom: none;
+}
+
+.credit-used-card .balance-status {
+    border-radius: 0 0 12px 12px;
+    padding: 20px 20px 20px 20px;
+    margin-top: 0;
+    border-top: none;
+}
+
+.progress-fill-used {
+    width: 24%;
+    height: 100%;
+    background-color: #ffa500;
+    border-radius: 15px 0 0 15px;
+}
+
+.progress-remaining-used {
+    width: 76%;
+    height: 100%;
+    background-color: #044a95;
+    border-radius: 0 15px 15px 0;
+}
+
+.used-text {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    z-index: 2;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
